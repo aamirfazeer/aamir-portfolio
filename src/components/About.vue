@@ -9,32 +9,34 @@
       <div class="grid md:grid-cols-2 gap-12 items-center">
         <div class="space-y-6">
           <p class="text-lg text-gray-300 leading-relaxed">
-            I'm a passionate full-stack developer with a love for creating beautiful, 
-            functional web applications. With expertise in modern JavaScript frameworks 
-            and a keen eye for design, I bring ideas to life through code.
+            I'm a fast learner and dedicated Computer Science undergraduate at the University of 
+            Colombo School of Computing (UCSC), currently pursuing my Bachelor of Science (Honours) 
+            in Computer Science with a GPA of 3.51/4.0.
           </p>
           <p class="text-lg text-gray-300 leading-relaxed">
-            My journey in web development started with a curiosity about how websites work, 
-            and it has evolved into a career focused on building exceptional user experiences. 
-            I enjoy working with cutting-edge technologies and continuously learning new skills.
+            I'm seeking a Software Engineer position to gain hands-on experience and apply my skills 
+            in React, Next.js, React Native, Vue.js, Java, NestJS, and JavaScript in a professional 
+            setting. I'm eager to build a strong foundation in the IT industry by effectively 
+            applying academic knowledge to real-world scenarios and contributing to innovative projects.
           </p>
           <p class="text-lg text-gray-300 leading-relaxed">
-            When I'm not coding, you can find me exploring new technologies, contributing to 
-            open-source projects, or sharing knowledge with the developer community.
+            Currently, I serve as a Teaching Assistant at UCSC, helping students with Data Structures 
+            and Algorithms, and I have professional experience as a Software Engineer Intern at ZaVolt (Pvt) Ltd, 
+            where I worked on building responsive web and mobile interfaces with modern frameworks.
           </p>
           
           <div class="flex flex-wrap gap-4 mt-8">
             <div class="card">
-              <div class="text-3xl font-bold gradient-text">50+</div>
-              <div class="text-gray-400">Projects Completed</div>
+              <div class="text-3xl font-bold gradient-text">3.51</div>
+              <div class="text-gray-400">GPA / 4.0</div>
             </div>
             <div class="card">
-              <div class="text-3xl font-bold gradient-text">3+</div>
-              <div class="text-gray-400">Years Experience</div>
+              <div class="text-3xl font-bold gradient-text">UCSC</div>
+              <div class="text-gray-400">Computer Science</div>
             </div>
             <div class="card">
-              <div class="text-3xl font-bold gradient-text">20+</div>
-              <div class="text-gray-400">Happy Clients</div>
+              <div class="text-3xl font-bold gradient-text">Colombo</div>
+              <div class="text-gray-400">Sri Lanka</div>
             </div>
           </div>
         </div>

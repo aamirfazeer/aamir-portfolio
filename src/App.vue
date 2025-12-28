@@ -3,6 +3,7 @@
     <Navbar />
     <Hero />
     <About />
+    <Experience />
     <Skills />
     <Projects />
     <Contact />
@@ -15,6 +16,7 @@ import { onMounted } from 'vue'
 import Navbar from './components/Navbar.vue'
 import Hero from './components/Hero.vue'
 import About from './components/About.vue'
+import Experience from './components/Experience.vue'
 import Skills from './components/Skills.vue'
 import Projects from './components/Projects.vue'
 import Contact from './components/Contact.vue'

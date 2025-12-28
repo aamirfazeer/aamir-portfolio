@@ -62,57 +62,30 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 const projects = [
   {
     id: 1,
-    title: 'E-Commerce Platform',
-    description: 'A full-stack e-commerce solution with payment integration, user authentication, and admin dashboard.',
-    technologies: ['Vue.js', 'Node.js', 'MongoDB', 'Stripe'],
-    github: 'https://github.com',
-    demo: 'https://demo.com',
-    emoji: '🛒'
+    title: 'SkyClouds (POS System)',
+    description: 'Currently in the design phase for a comprehensive restaurant management POS system with modern architecture and scalable solutions.',
+    technologies: ['React', 'Bootstrap CSS', 'Spring Boot', 'AWS', 'PostgreSQL', 'Postman'],
+    github: 'https://github.com/aamir_fazeer',
+    demo: '#',
+    emoji: '☁️'
   },
   {
     id: 2,
-    title: 'Task Management App',
-    description: 'A collaborative task management application with real-time updates and team collaboration features.',
-    technologies: ['React', 'Firebase', 'Tailwind CSS'],
-    github: 'https://github.com',
-    demo: 'https://demo.com',
-    emoji: '✅'
+    title: 'TravelPoint',
+    description: 'A social media platform for sharing travel experiences, itineraries, and booking services. Developed with full-stack technologies for seamless user experience.',
+    technologies: ['React.js', 'React Native', 'PostgreSQL', 'Fast API'],
+    github: 'https://github.com/aamir_fazeer',
+    demo: '#',
+    emoji: '✈️'
   },
   {
     id: 3,
-    title: 'Social Media Dashboard',
-    description: 'Analytics dashboard for social media metrics with beautiful data visualizations and insights.',
-    technologies: ['Vue.js', 'Chart.js', 'REST API'],
-    github: 'https://github.com',
-    demo: 'https://demo.com',
-    emoji: '📊'
-  },
-  {
-    id: 4,
-    title: 'Weather App',
-    description: 'Beautiful weather application with location-based forecasts and interactive maps.',
-    technologies: ['Vue.js', 'OpenWeather API', 'GSAP'],
-    github: 'https://github.com',
-    demo: 'https://demo.com',
-    emoji: '🌤️'
-  },
-  {
-    id: 5,
-    title: 'Blog Platform',
-    description: 'Modern blog platform with markdown support, SEO optimization, and content management.',
-    technologies: ['Next.js', 'MDX', 'Tailwind CSS'],
-    github: 'https://github.com',
-    demo: 'https://demo.com',
-    emoji: '✍️'
-  },
-  {
-    id: 6,
-    title: 'Portfolio Website',
-    description: 'A stunning portfolio website showcasing projects, skills, and experience with smooth animations.',
-    technologies: ['Vue.js', 'GSAP', 'Tailwind CSS'],
-    github: 'https://github.com',
-    demo: 'https://demo.com',
-    emoji: '🎨'
+    title: 'SmoothTix',
+    description: 'A comprehensive Highway Bus Booking and Location Tracking System. Designed a mobile app for drivers to share live location and users to view it. Includes QR code scanning for passenger admission.',
+    technologies: ['HTML', 'CSS', 'JavaScript', 'Java', 'Apache Tomcat', 'MySQL', 'Selenium'],
+    github: 'https://github.com/aamir_fazeer',
+    demo: '#',
+    emoji: '🚌'
   },
 ]
 

@@ -5,20 +5,21 @@ import {
   faGithub, 
   faLinkedin, 
   faTwitter, 
-  faInstagram,
-  faEnvelope,
-  faCode,
-  faLaptopCode,
-  faMobileAlt,
-  faDatabase,
-  faCloud
+  faInstagram
 } from '@fortawesome/free-brands-svg-icons'
 import { 
   faBars, 
   faTimes, 
   faArrowRight,
   faExternalLinkAlt,
-  faEnvelope as faEnvelopeSolid
+  faEnvelope,
+  faPhone,
+  faBriefcase,
+  faCode,
+  faLaptopCode,
+  faMobileAlt,
+  faDatabase,
+  faCloud
 } from '@fortawesome/free-solid-svg-icons'
 import './style.css'
 import App from './App.vue'
@@ -29,17 +30,18 @@ library.add(
   faLinkedin, 
   faTwitter, 
   faInstagram,
-  faEnvelope,
-  faCode,
-  faLaptopCode,
-  faMobileAlt,
-  faDatabase,
-  faCloud,
   faBars,
   faTimes,
   faArrowRight,
   faExternalLinkAlt,
-  faEnvelopeSolid
+  faEnvelope,
+  faPhone,
+  faBriefcase,
+  faCode,
+  faLaptopCode,
+  faMobileAlt,
+  faDatabase,
+  faCloud
 )
 
 createApp(App)

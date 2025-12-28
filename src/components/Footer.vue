@@ -28,10 +28,8 @@ import { ref } from 'vue'
 const currentYear = ref(new Date().getFullYear())
 
 const socialLinks = [
-  { name: 'GitHub', icon: 'github', url: 'https://github.com' },
-  { name: 'LinkedIn', icon: 'linkedin', url: 'https://linkedin.com' },
-  { name: 'Twitter', icon: 'twitter', url: 'https://twitter.com' },
-  { name: 'Instagram', icon: 'instagram', url: 'https://instagram.com' },
+  { name: 'GitHub', icon: 'github', url: 'https://github.com/aamir_fazeer' },
+  { name: 'LinkedIn', icon: 'linkedin', url: 'https://linkedin.com/in/AamirFazeer' },
 ]
 </script>
 

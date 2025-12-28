@@ -20,20 +20,33 @@
             
             <div class="space-y-4">
               <a 
-                href="mailto:your.email@example.com"
+                href="mailto:aamirfazeer@gmail.com"
                 class="flex items-center space-x-4 card group hover:border-blue-500 transition-all"
               >
                 <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
-                  <font-awesome-icon icon="envelope-solid" class="text-blue-400 text-xl" />
+                  <font-awesome-icon icon="envelope" class="text-blue-400 text-xl" />
                 </div>
                 <div>
                   <div class="text-sm text-gray-400">Email</div>
-                  <div class="text-gray-200">your.email@example.com</div>
+                  <div class="text-gray-200">aamirfazeer@gmail.com</div>
                 </div>
               </a>
               
               <a 
-                href="https://linkedin.com"
+                href="tel:+94719669348"
+                class="flex items-center space-x-4 card group hover:border-blue-500 transition-all"
+              >
+                <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
+                  <font-awesome-icon icon="phone" class="text-blue-400 text-xl" />
+                </div>
+                <div>
+                  <div class="text-sm text-gray-400">Phone</div>
+                  <div class="text-gray-200">+94 71 966 9348</div>
+                </div>
+              </a>
+              
+              <a 
+                href="https://linkedin.com/in/AamirFazeer"
                 target="_blank"
                 class="flex items-center space-x-4 card group hover:border-blue-500 transition-all"
               >
@@ -42,12 +55,12 @@
                 </div>
                 <div>
                   <div class="text-sm text-gray-400">LinkedIn</div>
-                  <div class="text-gray-200">linkedin.com/in/yourprofile</div>
+                  <div class="text-gray-200">linkedin.com/in/AamirFazeer</div>
                 </div>
               </a>
               
               <a 
-                href="https://github.com"
+                href="https://github.com/aamir_fazeer"
                 target="_blank"
                 class="flex items-center space-x-4 card group hover:border-blue-500 transition-all"
               >
@@ -56,7 +69,7 @@
                 </div>
                 <div>
                   <div class="text-sm text-gray-400">GitHub</div>
-                  <div class="text-gray-200">github.com/yourusername</div>
+                  <div class="text-gray-200">github.com/aamir_fazeer</div>
                 </div>
               </a>
             </div>

@@ -39,40 +39,40 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 const skills = [
   {
-    name: 'Frontend Development',
+    name: 'Programming Languages',
+    icon: 'code',
+    description: 'Proficient in multiple programming languages',
+    technologies: ['Java', 'C', 'C++', 'JavaScript', 'HTML', 'CSS', 'PHP', 'SQL', 'Python']
+  },
+  {
+    name: 'Frontend Frameworks',
     icon: 'laptop-code',
     description: 'Building responsive and interactive user interfaces',
-    technologies: ['Vue.js', 'React', 'JavaScript', 'TypeScript', 'HTML5', 'CSS3']
+    technologies: ['React.js', 'Next.js', 'Vue.js', 'React Native', 'Node.js']
   },
   {
     name: 'Backend Development',
     icon: 'code',
     description: 'Creating robust server-side applications and APIs',
-    technologies: ['Node.js', 'Express', 'Python', 'Django', 'REST APIs', 'GraphQL']
-  },
-  {
-    name: 'Mobile Development',
-    icon: 'mobile-alt',
-    description: 'Developing cross-platform mobile applications',
-    technologies: ['React Native', 'Flutter', 'Ionic', 'PWA']
+    technologies: ['NestJS', 'Spring Boot', 'Fast API', 'Node.js', 'REST APIs']
   },
   {
     name: 'Database Management',
     icon: 'database',
     description: 'Designing and managing efficient database systems',
-    technologies: ['MongoDB', 'PostgreSQL', 'MySQL', 'Redis', 'Firebase']
+    technologies: ['MySQL', 'PostgreSQL', 'MongoDB']
   },
   {
-    name: 'Cloud & DevOps',
-    icon: 'cloud',
-    description: 'Deploying and managing cloud infrastructure',
-    technologies: ['AWS', 'Docker', 'Kubernetes', 'CI/CD', 'Vercel', 'Netlify']
-  },
-  {
-    name: 'UI/UX Design',
+    name: 'Developer Tools',
     icon: 'laptop-code',
-    description: 'Creating beautiful and intuitive user experiences',
-    technologies: ['Figma', 'Adobe XD', 'Tailwind CSS', 'Styled Components']
+    description: 'Tools and platforms for development workflow',
+    technologies: ['Git', 'Strapi', 'Android Studio', 'VS Code', 'IntelliJ', 'Figma', 'Postman']
+  },
+  {
+    name: 'Testing & Quality',
+    icon: 'code',
+    description: 'Ensuring code quality and reliability',
+    technologies: ['Selenium', 'Postman API', 'Testing']
   },
 ]
 

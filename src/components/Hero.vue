@@ -9,13 +9,13 @@
     <div class="section-container relative z-10 text-center">
       <div class="fade-in">
         <h1 class="text-5xl md:text-7xl font-bold mb-6">
-          Hi, I'm <span class="gradient-text">Aamir</span>
+          Hi, I'm <span class="gradient-text">Aamir Fazeer</span>
         </h1>
         <p class="text-xl md:text-2xl text-gray-400 mb-4">
-          Full Stack Developer & UI/UX Enthusiast
+          Software Engineer
         </p>
         <p class="text-lg text-gray-500 mb-8 max-w-2xl mx-auto">
-          Crafting beautiful and functional web experiences with modern technologies
+          A fast learner and dedicated Computer Science undergraduate seeking to apply skills in React, Next.js, React Native, Vue.js, Java, NestJS, and JavaScript in professional settings
         </p>
         
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
@@ -65,10 +65,9 @@ import { onMounted } from 'vue'
 import { gsap } from 'gsap'
 
 const socialLinks = [
-  { name: 'GitHub', icon: 'github', url: 'https://github.com' },
-  { name: 'LinkedIn', icon: 'linkedin', url: 'https://linkedin.com' },
-  { name: 'Twitter', icon: 'twitter', url: 'https://twitter.com' },
-  { name: 'Email', icon: 'envelope', url: 'mailto:your.email@example.com' },
+  { name: 'GitHub', icon: 'github', url: 'https://github.com/aamir_fazeer' },
+  { name: 'LinkedIn', icon: 'linkedin', url: 'https://linkedin.com/in/AamirFazeer' },
+  { name: 'Email', icon: 'envelope', url: 'mailto:aamirfazeer@gmail.com' },
 ]
 
 const scrollToSection = (href) => {
