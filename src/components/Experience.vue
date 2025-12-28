@@ -15,7 +15,7 @@
           <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
             <div class="flex-1">
               <div class="flex items-center mb-2">
-                <font-awesome-icon icon="briefcase" class="text-blue-400 text-xl mr-3" />
+                <font-awesome-icon :icon="['fas', 'briefcase']" class="text-blue-400 text-xl mr-3" />
                 <h3 class="text-2xl font-semibold">{{ exp.title }}</h3>
               </div>
               <p class="text-blue-400 font-medium mb-2">{{ exp.company }}</p>
@@ -96,16 +96,22 @@ const experiences = [
 onMounted(() => {
   gsap.registerPlugin(ScrollTrigger)
   
-  gsap.from('.card', {
-    opacity: 0,
-    y: 50,
-    duration: 0.8,
-    stagger: 0.2,
-    scrollTrigger: {
-      trigger: '#experience',
-      start: 'top 70%',
-    },
-  })
+  // Animate cards on scroll using fromTo
+  gsap.fromTo('#experience .card', 
+    { opacity: 0, y: 50 },
+    {
+      opacity: 1,
+      y: 0,
+      duration: 0.8,
+      stagger: 0.2,
+      immediateRender: false,
+      scrollTrigger: {
+        trigger: '#experience',
+        start: 'top 80%',
+        toggleActions: 'play none none none',
+      },
+    }
+  )
 })
 </script>
 

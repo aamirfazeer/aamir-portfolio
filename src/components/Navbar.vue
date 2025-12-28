@@ -27,7 +27,7 @@
           @click="toggleMobileMenu"
           class="md:hidden text-gray-300 hover:text-blue-400 transition-colors"
         >
-          <font-awesome-icon :icon="mobileMenuOpen ? 'times' : 'bars'" class="text-2xl" />
+          <font-awesome-icon :icon="mobileMenuOpen ? ['fas', 'times'] : ['fas', 'bars']" class="text-2xl" />
         </button>
       </div>
     </div>

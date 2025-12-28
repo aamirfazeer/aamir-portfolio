@@ -40,37 +40,37 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 const skills = [
   {
     name: 'Programming Languages',
-    icon: 'code',
+    icon: ['fas', 'code'],
     description: 'Proficient in multiple programming languages',
     technologies: ['Java', 'C', 'C++', 'JavaScript', 'HTML', 'CSS', 'PHP', 'SQL', 'Python']
   },
   {
     name: 'Frontend Frameworks',
-    icon: 'laptop-code',
+    icon: ['fas', 'laptop-code'],
     description: 'Building responsive and interactive user interfaces',
     technologies: ['React.js', 'Next.js', 'Vue.js', 'React Native', 'Node.js']
   },
   {
     name: 'Backend Development',
-    icon: 'code',
+    icon: ['fas', 'code'],
     description: 'Creating robust server-side applications and APIs',
     technologies: ['NestJS', 'Spring Boot', 'Fast API', 'Node.js', 'REST APIs']
   },
   {
     name: 'Database Management',
-    icon: 'database',
+    icon: ['fas', 'database'],
     description: 'Designing and managing efficient database systems',
     technologies: ['MySQL', 'PostgreSQL', 'MongoDB']
   },
   {
     name: 'Developer Tools',
-    icon: 'laptop-code',
+    icon: ['fas', 'laptop-code'],
     description: 'Tools and platforms for development workflow',
     technologies: ['Git', 'Strapi', 'Android Studio', 'VS Code', 'IntelliJ', 'Figma', 'Postman']
   },
   {
     name: 'Testing & Quality',
-    icon: 'code',
+    icon: ['fas', 'code'],
     description: 'Ensuring code quality and reliability',
     technologies: ['Selenium', 'Postman API', 'Testing']
   },
@@ -79,16 +79,22 @@ const skills = [
 onMounted(() => {
   gsap.registerPlugin(ScrollTrigger)
   
-  gsap.from('.card', {
-    opacity: 0,
-    y: 50,
-    duration: 0.8,
-    stagger: 0.1,
-    scrollTrigger: {
-      trigger: '#skills',
-      start: 'top 70%',
-    },
-  })
+  // Animate cards on scroll using fromTo
+  gsap.fromTo('#skills .card',
+    { opacity: 0, y: 50 },
+    {
+      opacity: 1,
+      y: 0,
+      duration: 0.8,
+      stagger: 0.1,
+      immediateRender: false,
+      scrollTrigger: {
+        trigger: '#skills',
+        start: 'top 80%',
+        toggleActions: 'play none none none',
+      },
+    }
+  )
 })
 </script>
 

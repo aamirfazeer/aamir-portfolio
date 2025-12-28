@@ -24,7 +24,7 @@
                 class="flex items-center space-x-4 card group hover:border-blue-500 transition-all"
               >
                 <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
-                  <font-awesome-icon icon="envelope" class="text-blue-400 text-xl" />
+                  <font-awesome-icon :icon="['fas', 'envelope']" class="text-blue-400 text-xl" />
                 </div>
                 <div>
                   <div class="text-sm text-gray-400">Email</div>
@@ -37,7 +37,7 @@
                 class="flex items-center space-x-4 card group hover:border-blue-500 transition-all"
               >
                 <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
-                  <font-awesome-icon icon="phone" class="text-blue-400 text-xl" />
+                  <font-awesome-icon :icon="['fas', 'phone']" class="text-blue-400 text-xl" />
                 </div>
                 <div>
                   <div class="text-sm text-gray-400">Phone</div>
@@ -51,7 +51,7 @@
                 class="flex items-center space-x-4 card group hover:border-blue-500 transition-all"
               >
                 <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
-                  <font-awesome-icon icon="linkedin" class="text-blue-400 text-xl" />
+                  <font-awesome-icon :icon="['fab', 'linkedin']" class="text-blue-400 text-xl" />
                 </div>
                 <div>
                   <div class="text-sm text-gray-400">LinkedIn</div>
@@ -65,7 +65,7 @@
                 class="flex items-center space-x-4 card group hover:border-blue-500 transition-all"
               >
                 <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
-                  <font-awesome-icon icon="github" class="text-blue-400 text-xl" />
+                  <font-awesome-icon :icon="['fab', 'github']" class="text-blue-400 text-xl" />
                 </div>
                 <div>
                   <div class="text-sm text-gray-400">GitHub</div>

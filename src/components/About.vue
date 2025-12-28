@@ -43,9 +43,11 @@
         
         <div class="relative">
           <div class="aspect-square rounded-2xl overflow-hidden border-4 border-blue-500/50 shadow-2xl">
-            <div class="w-full h-full bg-gradient-to-br from-blue-500/20 to-purple-600/20 flex items-center justify-center">
-              <div class="text-6xl font-bold gradient-text">A</div>
-            </div>
+            <img 
+              :src="aamirImage" 
+              alt="Aamir Fazeer" 
+              class="w-full h-full object-cover"
+            />
           </div>
           <div class="absolute -bottom-4 -right-4 w-full h-full bg-gradient-to-br from-blue-500/20 to-purple-600/20 rounded-2xl -z-10"></div>
         </div>
@@ -58,20 +60,27 @@
 import { onMounted } from 'vue'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import aamirImage from '../Aamir.jpeg'
 
 onMounted(() => {
   gsap.registerPlugin(ScrollTrigger)
   
-  gsap.from('.card', {
-    opacity: 0,
-    scale: 0.8,
-    duration: 0.6,
-    stagger: 0.2,
-    scrollTrigger: {
-      trigger: '.card',
-      start: 'top 80%',
-    },
-  })
+  // Animate cards on scroll using fromTo
+  gsap.fromTo('#about .card',
+    { opacity: 0, scale: 0.8 },
+    {
+      opacity: 1,
+      scale: 1,
+      duration: 0.6,
+      stagger: 0.2,
+      immediateRender: false,
+      scrollTrigger: {
+        trigger: '#about',
+        start: 'top 80%',
+        toggleActions: 'play none none none',
+      },
+    }
+  )
 })
 </script>
 

@@ -20,14 +20,14 @@
                   target="_blank"
                   class="text-white hover:text-blue-400 transition-colors"
                 >
-                  <font-awesome-icon icon="github" class="text-2xl" />
+                  <font-awesome-icon :icon="['fab', 'github']" class="text-2xl" />
                 </a>
                 <a 
                   :href="project.demo" 
                   target="_blank"
                   class="text-white hover:text-blue-400 transition-colors"
                 >
-                  <font-awesome-icon icon="external-link-alt" class="text-2xl" />
+                  <font-awesome-icon :icon="['fas', 'external-link-alt']" class="text-2xl" />
                 </a>
               </div>
             </div>
@@ -92,16 +92,22 @@ const projects = [
 onMounted(() => {
   gsap.registerPlugin(ScrollTrigger)
   
-  gsap.from('.card', {
-    opacity: 0,
-    scale: 0.9,
-    duration: 0.6,
-    stagger: 0.1,
-    scrollTrigger: {
-      trigger: '#projects',
-      start: 'top 70%',
-    },
-  })
+  // Animate cards on scroll using fromTo
+  gsap.fromTo('#projects .card',
+    { opacity: 0, scale: 0.9 },
+    {
+      opacity: 1,
+      scale: 1,
+      duration: 0.6,
+      stagger: 0.1,
+      immediateRender: false,
+      scrollTrigger: {
+        trigger: '#projects',
+        start: 'top 80%',
+        toggleActions: 'play none none none',
+      },
+    }
+  )
 })
 </script>
 

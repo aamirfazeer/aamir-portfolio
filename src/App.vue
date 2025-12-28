@@ -27,18 +27,31 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 gsap.registerPlugin(ScrollTrigger)
 
 onMounted(() => {
-  // Smooth scroll animations
+  // Ensure all fade-in elements are visible by default
+  gsap.set('.fade-in', { opacity: 1, y: 0 })
+  
+  // Smooth scroll animations - only animate if not already in view
   gsap.utils.toArray('.fade-in').forEach((element) => {
-    gsap.from(element, {
-      opacity: 0,
-      y: 50,
-      duration: 1,
-      scrollTrigger: {
-        trigger: element,
-        start: 'top 80%',
-        toggleActions: 'play none none none',
-      },
-    })
+    const rect = element.getBoundingClientRect()
+    const isInView = rect.top < window.innerHeight
+    
+    if (!isInView) {
+      // Element not in view, animate on scroll
+      gsap.fromTo(element, 
+        { opacity: 0, y: 50 },
+        {
+          opacity: 1,
+          y: 0,
+          duration: 1,
+          ease: 'power2.out',
+          scrollTrigger: {
+            trigger: element,
+            start: 'top 85%',
+            toggleActions: 'play none none none',
+          },
+        }
+      )
+    }
   })
 })
 </script>

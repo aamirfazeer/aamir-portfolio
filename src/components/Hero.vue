@@ -25,7 +25,7 @@
             @click="scrollToSection('#projects')"
           >
             View My Work
-            <font-awesome-icon icon="arrow-right" class="ml-2" />
+            <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-2" />
           </a>
           <a 
             href="#contact" 
@@ -65,9 +65,9 @@ import { onMounted } from 'vue'
 import { gsap } from 'gsap'
 
 const socialLinks = [
-  { name: 'GitHub', icon: 'github', url: 'https://github.com/aamir_fazeer' },
-  { name: 'LinkedIn', icon: 'linkedin', url: 'https://linkedin.com/in/AamirFazeer' },
-  { name: 'Email', icon: 'envelope', url: 'mailto:aamirfazeer@gmail.com' },
+  { name: 'GitHub', icon: ['fab', 'github'], url: 'https://github.com/aamir_fazeer' },
+  { name: 'LinkedIn', icon: ['fab', 'linkedin'], url: 'https://linkedin.com/in/AamirFazeer' },
+  { name: 'Email', icon: ['fas', 'envelope'], url: 'mailto:aamirfazeer@gmail.com' },
 ]
 
 const scrollToSection = (href) => {
